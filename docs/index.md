@@ -5,7 +5,7 @@ hide:
 
 # Willkommen im HEiDi-Benutzerhandbuch
 
-HEiDi ist die kostenlose **Hilfeapp für Einsatzdienste** – für alle, die einsatz-artig arbeiten: Feuerwehr, Rettungsdienst, Katastrophenschutz, Psychosoziale Notfallversorgung, Stäbe und viele mehr. Hier findest du alles, was du für die Arbeit mit der App wissen musst.
+HEiDi ist die kostenlose **Hilfeapp für Einsatzdienste** – für alle, die einsatz-artig arbeiten: Feuerwehr, Rettungsdienst, Katastrophenschutz, Psychosoziale Notfallversorgung, Stäbe und vieles mehr. Hier findest du alles, was du für die Arbeit mit der App wissen musst.
 
 <div class="grid cards" markdown>
 
