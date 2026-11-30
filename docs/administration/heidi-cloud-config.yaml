@@ -2,7 +2,7 @@
 #
 # HEiDi-Backend-Server per cloud-init einrichten
 # -----------------------------------------------
-# Anleitung: https://vdue-e-v.github.io/heidi-benutzerhandbuch/administration/cloud-init/
+# Anleitung: https://benutzerhandbuch.hilfeapp.org/administration/cloud-init/
 #
 # Vor dem Einfügen anpassen (alle Stellen mit <...>):
 #   1. <ADMIN_BENUTZER>       Name deines Admin-Benutzers für SSH, z. B. holu

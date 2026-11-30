@@ -276,7 +276,7 @@ Die Einstellungen des Backends – Port, Datenbankzugang, Administrator, E-Mail 
 Lade das Skript auf den Server, zum Beispiel direkt aus diesem Benutzerhandbuch:
 
 ```bash
-curl -O https://vdue-e-v.github.io/heidi-benutzerhandbuch/administration/setup-env.sh
+curl -O https://benutzerhandbuch.hilfeapp.org/administration/setup-env.sh
 ```
 
 Führe es **als root** aus und gib als Ziel die Konfigurationsdatei an:

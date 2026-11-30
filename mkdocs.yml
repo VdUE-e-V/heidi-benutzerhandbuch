@@ -1,7 +1,7 @@
 site_name: HEiDi-Benutzerhandbuch
 site_description: Das Nachschlagewerk zu allen Funktionen der HEiDi-App – der Hilfeapp für Einsatzdienste.
 site_author: Verein zur digitalen Unterstützung von Einsatzdiensten e.V.
-site_url: https://vdue-e-v.github.io/heidi-benutzerhandbuch/
+site_url: https://benutzerhandbuch.hilfeapp.org/
 repo_url: https://github.com/VdUE-e-V/heidi-benutzerhandbuch
 repo_name: VdUE-e-V/heidi-benutzerhandbuch
 edit_uri: edit/main/docs/
@@ -12,6 +12,8 @@ copyright: >-
 
 theme:
   name: material
+  # Eigene Vorlagen, z. B. die 404-Seite mit Weiterleitung alter Wiki-Adressen
+  custom_dir: overrides
   language: de
   palette:
     - media: "(prefers-color-scheme: light)"
