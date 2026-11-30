@@ -2,7 +2,7 @@
 
 Das Benutzerhandbuch ist dein großes Nachschlagewerk rund um alle Funktionen, Möglichkeiten und Anleitungen zur HEiDi-App und zum HEiDi-Editor.
 
-📖 **Online lesen:** <https://vdue-e-v.github.io/heidi-benutzerhandbuch/>
+📖 **Online lesen:** <https://benutzerhandbuch.hilfeapp.org/>
 
 ## Inhalt
 

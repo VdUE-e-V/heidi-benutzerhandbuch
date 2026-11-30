@@ -1,0 +1,57 @@
+{#-
+  404-Seite des Benutzerhandbuchs.
+
+  Das neue Handbuch hat die Adresse des alten DokuWikis übernommen
+  (benutzerhandbuch.hilfeapp.org). GitHub Pages kennt keine Weiterleitungen
+  auf dem Server, deshalb leitet diese Seite alte Wiki-Adressen im Browser
+  auf die passende neue Seite um, z. B.:
+
+    /doku.php/inhalte_herunterladen
+    /doku.php?id=inhalte_herunterladen
+    /doku.php?id=namensraum:seite
+
+  Weitere alte Seiten in WIKI_SEITEN ergänzen: links die Seiten-ID aus dem
+  Wiki (klein geschrieben, Namensräume mit ":"), rechts der Pfad der neuen
+  Seite relativ zur Startseite des Handbuchs. Alte Wiki-Adressen ohne
+  Eintrag landen auf der Startseite.
+-#}
+{% extends "main.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  <script>
+    (function () {
+      var WIKI_SEITEN = {
+        "start": "",
+        "inhalte_herunterladen": "erste-schritte/pakete-und-handbuecher/",
+        "ein_neues_paket_erstellen": "editor/pakete/"
+      };
+
+      var pfad = window.location.pathname;
+      var treffer = pfad.match(/\/doku\.php(?:\/(.*))?$/i);
+      if (!treffer) return;
+
+      var id = treffer[1] || new URLSearchParams(window.location.search).get("id") || "";
+      try { id = decodeURIComponent(id); } catch (e) {}
+      id = id.replace(/\//g, ":").replace(/^:+|:+$/g, "").toLowerCase();
+
+      var ziel = Object.prototype.hasOwnProperty.call(WIKI_SEITEN, id) ? WIKI_SEITEN[id] : "";
+      window.location.replace({{ (config.site_url or "/") | tojson }} + ziel);
+    })();
+  </script>
+{% endblock %}
+
+{% block content %}
+  <h1>Seite nicht gefunden</h1>
+  <p>
+    Diese Seite gibt es im Benutzerhandbuch nicht (mehr). Vielleicht hilft
+    dir die <a href="{{ config.site_url or '/' }}">Startseite</a> oder die
+    Suche oben weiter.
+  </p>
+  <p>
+    Du kommst über einen Link ins alte Wiki? Das bisherige Benutzerhandbuch
+    wurde durch dieses ersetzt. Schreib uns gern an
+    <a href="mailto:info@hilfeapp.org">info@hilfeapp.org</a>, wo der Link
+    stand, dann korrigieren wir ihn.
+  </p>
+{% endblock %}
