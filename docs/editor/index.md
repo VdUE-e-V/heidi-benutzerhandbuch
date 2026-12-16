@@ -49,6 +49,12 @@ Fast alle Inhalte sind Tabellen, die gleich funktionieren:
 
     Festlegen, was die Einsatzübersicht der App zu welchem Einsatz anzeigt.
 
+-   :material-file-send: **[Protokolle und Exporte](protokolle-und-exporte.md)**
+
+    ---
+
+    Lagemeldungen und Protokolle anlegen, die dein Team teilen oder an dich senden kann.
+
 -   :material-book-open-variant: **[Handbücher bearbeiten](handbuecher.md)**
 
     ---
@@ -74,7 +80,7 @@ Unter **Mein Profil** siehst du deine Benutzer-ID, deinen Benutzernamen und dein
 
 ## Protokolle & Exporte
 
-Hier siehst du die Protokolle und Exporte, die dein Team aus der App gesendet hat, mit Anzahl und Datum des neuesten Eintrags. Ein Export entsteht, wenn in einem Paket die Aktion **Export versenden** eingerichtet ist, siehe [WENN-DANN-Regeln](regeln.md#dann-aktionen).
+Hier siehst du die Protokolle und Exporte, die dein Team aus der App gesendet hat, mit Anzahl und Datum des neuesten Eintrags. Ein Export entsteht, wenn in einem Paket die Aktion **Export versenden** eingerichtet ist. Wie du Exporte anlegst und gesendete Berichte ansiehst, steht unter [Protokolle und Exporte einrichten](protokolle-und-exporte.md).
 
 ## HEiDi-Simulator
 
