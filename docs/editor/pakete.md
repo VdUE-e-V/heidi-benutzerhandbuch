@@ -30,6 +30,7 @@ Mit **Neues Paket** legst du ein Paket an. Ein Klick auf ein Paket öffnet seine
 | **[Checklisten](#checklisten-und-formulare)** | Checklisten und Formulare | [Checklisten und Protokolle](../app/checklisten-und-protokolle.md) |
 | **[Mitarbeiter](#mitarbeiter)** | wer im Editor mitarbeiten darf | – |
 | **[Fall-Management](#fall-management)** | Einsatzstichwörter und Formularfelder | Einsatzformular |
+| **[Protokolle & Exporte](protokolle-und-exporte.md)** | Lagemeldungen, Protokolle und Berichte, die dein Team verschicken kann | [Protokoll absenden](../app/checklisten-und-protokolle.md#protokoll-absenden) |
 
 ## Einstellungen
 

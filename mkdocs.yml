@@ -91,6 +91,7 @@ nav:
       - editor/index.md
       - Pakete bearbeiten: editor/pakete.md
       - WENN-DANN-Regeln: editor/regeln.md
+      - Protokolle und Exporte: editor/protokolle-und-exporte.md
       - Handbücher bearbeiten: editor/handbuecher.md
   - Für Administratoren:
       - administration/index.md

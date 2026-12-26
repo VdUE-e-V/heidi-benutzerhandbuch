@@ -24,6 +24,9 @@ Einsatzstichwort
 Einsatzübersicht
 :   Die zentrale Ansicht eines Einsatzes, gegliedert in Abschnitte wie Vorbereitung, Einsatz und Nachbereitung.
 
+Export
+:   Ein Protokoll oder eine Meldung mit Daten aus einem Einsatz, z. B. eine Lagemeldung. Wird in der App geteilt oder an den Server gesendet. Siehe [Protokolle und Exporte einrichten](../editor/protokolle-und-exporte.md).
+
 Fall
 :   Im HEiDi-Editor die übergeordnete Ebene, die mehrere Einsätze zusammenfasst.
 

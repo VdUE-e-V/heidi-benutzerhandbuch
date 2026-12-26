@@ -49,7 +49,7 @@ Mit **Bedingung umkehren (WENN NICHT …)** greift die Bedingung genau dann, wen
 | **Handbucheintrag anzeigen** | einen Artikel, ein PDF oder einen Algorithmus aus einem Handbuch |
 | **Materialverwaltung anzeigen** | eine Materialliste |
 | **Kontakteverzeichnis anzeigen** | Kontakte aus dem Kontakte-Verzeichnis |
-| **Export versenden** | die Möglichkeit, die Einsatzdaten als Export zu verschicken; gesendete Exporte erscheinen im Editor unter **Protokolle & Exporte** |
+| **Export versenden** | die Möglichkeit, die Einsatzdaten als Export zu verschicken; gesendete Exporte erscheinen im Editor unter **Protokolle & Exporte**, siehe [Protokolle und Exporte einrichten](protokolle-und-exporte.md) |
 
 ![Auswahl des Aktionstyps einer DANN-Aktion](../assets/screenshots/editor-dann-aktion.jpg){ .screenshot-desktop }
 
